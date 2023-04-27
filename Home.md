@@ -19,19 +19,14 @@ Welcome to the website wiki!
 #################################
 # Docker
 
-- docker ps
+|Action                                  |Commands                          |
+|----------------------------------------|----------------------------------|
+|Check active docker containers          | docker ps                        |
+|Check active/inactive docker containers | docker ps -a                     |
+|stop active container                   | docker stop [name]               |
+|restart container                       | docker restart [name]            |
+|remove image                            | docker rm [dockerID]             |
 
-kijken welke containers er draaien
-
-- docker ps -a
-
-+ degene die niet draaien
-
-- docker stop [naam]
-
-- docker restart [naam]
-
-- docker rm
 
 https://hub.docker.com/_/httpd
 
