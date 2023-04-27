@@ -1,26 +1,15 @@
 Welcome to the website wiki!
 
-|Endpoint                             |Description                                              |
-|-------------------------------------|---------------------------------------------------------|
-| https://enum-euwe4.internal.messageb|Only reachable from mb-k8s-prod default VPC              |
+|Action                               |Commands                                 |
+|-------------------------------------|-----------------------------------------|
+|Activate git for this directory      | git init                                |
+|Status bekijken                      | git status                              |
+|Status bekijken                      | git status                              |
+|git files toevoegen                  | git add . or git add [filename]         |
 
 
 
-- git init
-directory git ready maken
 
-- git status
-status bekijken
-
-- git add .
-alle files gaan we uploaden
-
-
-echo "# website" >> README.md
-
-git init
-
-git add README.md
 
 git commit -m "first commit"
 
