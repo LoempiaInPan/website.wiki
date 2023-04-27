@@ -1,0 +1,19 @@
+Welcome to the website wiki!
+
+- git init
+directory git ready maken
+
+- git status
+status bekijken
+
+- git add .
+alle files gaan we uploaden
+
+
+echo "# website" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/LoempiaInPan/website.git
+git push -u origin main
