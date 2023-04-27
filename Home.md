@@ -1,5 +1,11 @@
 Welcome to the website wiki!
 
+|Endpoint                             |Description                                              |
+|-------------------------------------|---------------------------------------------------------|
+| https://enum-euwe4.internal.messageb|Only reachable from mb-k8s-prod default VPC              |
+
+
+
 - git init
 directory git ready maken
 
