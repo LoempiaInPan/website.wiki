@@ -28,3 +28,12 @@ git push -u origin main
 - git branch --show-current
 
 show current branch
+
+- git branch -M main
+
+veranderen van branch
+
+- git pull
+
+download laatste versie
+
