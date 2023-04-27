@@ -40,6 +40,18 @@ download laatste versie
 #################################
 # Docker
 
+- docker ps
 
+kijken welke containers er draaien
+
+- docker ps -a
+
++ degene die niet draaien
+
+- docker stop [naam]
+
+- docker restart [naam]
+
+- docker rm
 
 
