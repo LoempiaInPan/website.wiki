@@ -6,31 +6,15 @@ Welcome to the website wiki!
 |Status bekijken                      | git status                              |
 |Status bekijken                      | git status                              |
 |git files toevoegen                  | git add . or git add [filename]         |
+|Rede van je change                   | git commit -m "first commit".           |
+|Je branch veranderen                 | git branch -M main                      |
+|branch bekijken                      | git branch --show-current               |
+|git repository bekijken              | git remote -v                           |
+|git repository toevoegen             | git remote add origin https://github.com/LoempiaInPan/website.git                           |
+|git files naar repo sturen           | git push -u origin main                 |
+|download git repository              | git pull
 
 
-
-
-
-git commit -m "first commit"
-
-git branch -M main
-
-git remote add origin https://github.com/LoempiaInPan/website.git
-
-git push -u origin main
-
-
-- git branch --show-current
-
-show current branch
-
-- git branch -M main
-
-veranderen van branch
-
-- git pull
-
-download laatste versie
 
 #################################
 # Docker
